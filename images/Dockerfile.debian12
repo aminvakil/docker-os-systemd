@@ -1,4 +1,4 @@
-FROM debian:bookworm-20261123
+FROM debian:bookworm-20261218
 
 LABEL maintainer="Amin Vakil <info@aminvakil.com>"
 
